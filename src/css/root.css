@@ -1,0 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap');
+:root{
+    --textColor: rgb(255,255,255);
+    --fontType: "Playfair Display"
+}

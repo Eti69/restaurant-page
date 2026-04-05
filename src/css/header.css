@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap');
+
+
+
+header{
+    display: flex;
+    flex-direction: row;
+    
+    justify-content: flex-end;
+    
+    padding: 30px;
+    
+    position: relative;
+    z-index: 1;
+    
+}
+
+
+nav button{
+
+    background-color: transparent;
+    border: none;
+    color: var(--textColor);
+    cursor: pointer;
+    padding-bottom: 6px;
+    overflow: visible;
+    position: relative;
+   
+    font-size: 20px;
+
+    font-family: "Playfair Display";
+
+}
+
+nav{
+    display: flex;
+    gap: 25px;
+}
+
+
+
+nav button::after{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--textColor);
+    transition: width 0.3s ease;
+
+}
+
+nav button:hover::after{
+    width: 100%;
+}

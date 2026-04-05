@@ -1,0 +1,47 @@
+body{
+    background: rgb(255,253,208);
+    color: var(--textColor);
+    font-family: var(--fontType);
+
+    font-size: 15px;
+
+    overflow: visible;
+}
+
+.menu-items{
+    width: 400px;
+}
+
+
+.menu-entry{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.image-container{
+    display: flex;
+    flex-direction: column;
+
+    gap: 50px;
+}
+
+
+
+.menu-container{
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+    padding-top: 150px;
+    box-sizing: border-box;
+    padding-bottom: 30px;
+}
+
+img{
+    width: 300px;
+    height: 200px;
+}
+
+.title{
+   text-align: center;
+}

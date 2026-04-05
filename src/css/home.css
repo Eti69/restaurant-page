@@ -1,0 +1,51 @@
+
+body{
+    margin: 0;
+    overflow: hidden;
+}
+#content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bg-image{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;  /* match viewport exactly */
+    object-fit: cover;
+    z-index: -1;     /* make sure text is above it */
+    display: block;
+    filter: brightness(0.5);
+}
+
+
+.textContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+}
+
+.main, .subMain{
+    color: var(--textColor);
+
+}
+
+.main{
+    font-size: 130px;
+    font-family:var(--fontType);
+}
+
+.subMain{
+    font-size: 30px;
+    align-self: center;
+    font-family: var(--fontType);
+}
